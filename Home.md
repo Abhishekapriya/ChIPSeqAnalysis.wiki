@@ -21,4 +21,4 @@ The histone marks data was obtained from Villar et al., Cell, Jan. 201534; Array
 Diego Villar, Camille Berthelot, Sarah Aldridge, Tim F Rayner, Margus Lukk, Miguel Pignatelli, Thomas J Park, Robert Deaville, Jonathan T Erichsen, Anna J Jasinska, James M A Turner, Mads F Bertelsen, Elizabeth P Murchison, Paul Flicek, Duncan T Odom
 
 
-[Click here for the paper.]()
+[Click here for the paper.](https://github.com/Abhishekapriya/ChIPSeqAnalysis/blob/main/HMPaper.pdf)
