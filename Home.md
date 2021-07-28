@@ -11,7 +11,7 @@ The Chip-seq data of transcription factors was obtained from Faure et al., Genom
 
 Andre J. Faure, Dominic Schmidt, Stephen Watt, Petra C. Schwalie, Michael D. Wilson, Huiling Xu, Robert G. Ramsay, Duncan T. Odom, and Paul Flicek
 
-[Click here for the paper.]()
+[Click here for the paper.](https://github.com/Abhishekapriya/ChIPSeqAnalysis/blob/main/TFPaper.pdf)
 
 ## Histone marks
 The histone marks data was obtained from Villar et al., Cell, Jan. 201534; ArrayExpress accession number E-MTAB-2633.
